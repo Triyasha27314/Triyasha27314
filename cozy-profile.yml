@@ -1,0 +1,51 @@
+name: Update cozy profile
+
+on:
+  schedule:
+    - cron: '23 1 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    paths:
+      - '.github/workflows/cozy-profile.yml'
+      - 'scripts/profile_stats.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cozy-profile-output
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate real public GitHub statistics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: python3 scripts/profile_stats.py
+
+      - name: Make lavender contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?palette=github-dark&color_snake=#EBC8F4&color_dots=#252036,#514268,#79619D,#B39AD7,#E7C8F5
+            dist/snake-light.svg?palette=github-light&color_snake=#7754A6&color_dots=#F1ECF7,#E1D3F2,#C9B4E7,#A285CA,#7855A8
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish generated files to output branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: output
+          force_orphan: true
+          enable_jekyll: false
