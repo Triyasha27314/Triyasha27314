@@ -43,20 +43,18 @@
 
 </div>
 
-### 📂 Selected projects
+### 📂 Selected Projects
 
-| Project | What I built | Focus |
-| :-- | :-- | :-- |
-| **CacheShield** | Adaptive randomized cache mapping against cache timing attacks. | Computer architecture · Security |
-| **Credential Leak Monitoring Simulator** | Simulated leak detection, credential search, risk analysis and alert dashboards. | Python · SQLite · Cybersecurity |
-| **Parallel Processing System** | Dynamic thread scheduling, load balancing and Sleeping Barber synchronization with FIFO fairness. | C · Pthreads · Operating systems |
-| **Currency Converter** | Currency conversion tools in C and Python, including an API-based live-rate version. | C · Python · APIs |
+| Project | What I built | Tech Stack |
+|---|---|---|
+| 🔐 [Credential Leak Monitor](https://github.com/Triyasha27314/credential-leak-monitor) | Credential leak simulation, risk scoring, bulk scanning and security dashboards. | Python · SQLite · Streamlit |
+| 🛡️ [CacheShield](https://github.com/Triyasha27314/cacheshield) | Adaptive randomized cache mapping simulator for exploring cache timing attacks. | Python · Streamlit |
+| 🧵 [Sleeping Barber FIFO](https://github.com/Triyasha27314/sleeping-barber-fifo) | Multithreaded synchronization using semaphores, bounded queues and FIFO fairness. | C · POSIX Threads |
+| 💱 [Currency Converter](https://github.com/Triyasha27314/currency-converter) | Console and API-powered GUI converters with history, visualization and CSV export. | C · Python · Tkinter · Pandas |
 
-<div align="center">
-
-[Explore my repositories ↗](https://github.com/triyasha27314?tab=repositories)
-
-</div>
+<p align="center">
+  <a href="https://github.com/Triyasha27314?tab=repositories">Explore my repositories ↗</a>
+</p>
 
 ### 📈 My coding activity
 
