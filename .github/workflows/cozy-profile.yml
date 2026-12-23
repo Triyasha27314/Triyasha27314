@@ -9,6 +9,7 @@ on:
     paths:
       - '.github/workflows/cozy-profile.yml'
       - 'scripts/profile_stats.py'
+      - 'README.md'
 
 permissions:
   contents: write
