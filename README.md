@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Triyasha Varshney 🌙
+# Hi, I'm Triyasha Varshney <3
 
 <img src="assets/typing.gif" alt="B.Tech CSE at UPES | Python, C and cybersecurity | Building one line at a time" width="720"/>
 
