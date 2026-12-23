@@ -60,7 +60,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/triyasha27314/triyasha27314/output/profile-stats.svg?v=2" alt="Live public GitHub statistics and languages" width="760"/>
+<img src="https://raw.githubusercontent.com/Triyasha27314/Triyasha27314/refs/heads/output/profile-stats.svg" alt="Live public GitHub statistics and languages" width="760"/>
 
 <sub>Public repository stats refresh daily. Languages reflect code bytes in my own public repositories, not skill levels.</sub>
 
